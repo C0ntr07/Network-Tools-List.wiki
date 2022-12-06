@@ -1,3 +1,7 @@
+https://haydenjames.io/90-linux-commands-frequently-used-by-linux-sysadmins/
+https://haydenjames.io/linux-networking-commands-scripts/
+
+
 This list of Linux Networking commands and scripts will receive ongoing updates:
 
 aria2 – downloading just about everything. Torrents included.
